@@ -2,7 +2,7 @@
 
 **Author:** Rohit Bamane
 **Date:** 20 July 2026
-**Status:** Active — Requires Lincoln Review
+**Status:** Final — Version 1.0. Open conflicts are flagged for Lincoln's confirmation.
 **Purpose:** Document all contradictions identified across source materials with precise references
 
 ---
@@ -30,10 +30,11 @@ These contradictions have **financial, legal, or architectural stakes** and must
 
 ---
 
-### C01 — FCA / Wallet Technology Approach 🔴 **HIGHEST RISK**
+### C01 — FCA / Wallet Technology Approach ✅ **RESOLVED**
 
 **Category:** Financial Regulation / Technology Architecture
-**Impact:** BLOCKING — Affects entire wallet design, regulatory compliance path, and technology stack
+**Impact:** Was BLOCKING — affects entire wallet design, regulatory compliance path, and technology stack
+**Resolution:** ✅ **Confirmed by Lincoln — 1:1 fiat-backed internal double-entry ledger.** Blockchain/Ethereum approach in the BRD is superseded.
 **Regulatory Stakes:** FCA compliance, AML/KYC requirements
 
 | Contradiction | Source A | Source B |
@@ -56,17 +57,16 @@ These are **mutually exclusive** regulatory and technical frameworks:
 - **If blockchain:** KO cannot guarantee 1:1 fiat parity; coin value will fluctuate; users need crypto knowledge; may not require FCA e-money license but unclear regulatory path
 - **If fiat-backed e-money:** KO must either register with FCA as e-money institution OR partner with licensed provider (Stripe, Mangopay); internal ledger system; predictable compliance path
 
-**Working Assumption for Phase 1 SDD:**
+**Confirmed Decision:**
 Internal double-entry ledger with 1:1 fiat backing (e-money model), using third-party licensed payment provider to handle FCA compliance.
 
 **Rationale:** The Wallet & Coin UX doc is more recent and specifically describes transaction flows consistent with fiat currency (top-up with card, cash-out to bank). The BRD's blockchain reference may be an early exploratory idea superseded by later thinking.
 
-**Resolution Required:** Confirm with Lincoln + legal advisor before Phase 2.
+**Resolution:** Wallet approach confirmed by Lincoln (Document Precedence Rule: a direct answer from Lincoln supersedes any document). The blockchain/Ethereum reference is discarded.
 
-**Questions for Lincoln:**
+**Still open (tracked separately as DD-004, not part of C01):**
 1. Has KlashOut taken legal advice on FCA e-money regulations?
-2. Is the intention to partner with a licensed payment provider (recommended) or pursue KO's own FCA e-money registration?
-3. Should I discard the blockchain/Ethereum reference entirely, or is there a hybrid model being considered?
+2. Will KO partner with a licensed payment provider (recommended) or pursue its own FCA e-money registration?
 
 ---
 
@@ -235,7 +235,7 @@ These do not block Phase 2 design but should be resolved for completeness.
 
 | ID | Contradiction | Category | Impact | Status |
 |----|--------------|----------|--------|--------|
-| C01 | FCA / Wallet Approach | Financial/Legal | 🔴 BLOCKING | Requires Lincoln + legal advisor |
+| C01 | FCA / Wallet Approach | Financial/Legal | ✅ RESOLVED | 1:1 fiat-backed (confirmed by Lincoln) |
 | C02 | Winner Determination Logic | Game Mechanics | 🟡 Affects design | Requires Lincoln |
 | C03 | Web-First Sequencing | Architecture | ✅ Documented | No contradiction (buried decision) |
 | C04 | Concurrency Ceiling | Scalability | 🔴 BLOCKING | Requires Lincoln |
@@ -249,7 +249,7 @@ These do not block Phase 2 design but should be resolved for completeness.
 
 1. **Schedule stakeholder alignment meeting** with Lincoln
 2. **Prepare "Questions for Lincoln" document** (derived from this register)
-3. **Obtain legal advice** on C01 (FCA/e-money) before Phase 2
+3. **Obtain legal advice** on the FCA e-money compliance path (DD-004) before Phase 2
 4. **Update SDD** with Lincoln's decisions once confirmed
 5. **Close this register** when all items are resolved
 

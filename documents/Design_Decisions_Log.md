@@ -2,7 +2,7 @@
 
 **Author:** Rohit Bamane
 **Date:** 20 July 2026
-**Status:** Living Document — Updated Throughout Phase 1
+**Status:** Final — Version 1.0
 **Purpose:** Record every significant architectural and design decision with rationale and alternatives considered
 
 ---
@@ -129,13 +129,13 @@ Need to recommend a technology stack that satisfies:
 
 ---
 
-### DD-003: Wallet as Internal Double-Entry Ledger (Working Assumption)
+### DD-003: Wallet as Internal Double-Entry Ledger
 
-**Status:** ⚠️ WORKING ASSUMPTION (requires Lincoln confirmation — see C01 in Conflict Register)
+**Status:** ✅ APPROVED (confirmed by Lincoln — see C01 in Conflict Register)
 **Date:** 20 July 2026
-**Approver:** Rohit (technical analysis) — **MUST CONFIRM WITH LINCOLN**
+**Approver:** Lincoln (decision), Rohit (technical analysis)
 
-**Decision (Working Assumption):**
+**Decision:**
 Klash Coin is implemented as an **internal double-entry ledger** with 1:1 fiat backing, NOT as blockchain/Ethereum.
 
 **Data Model:**
@@ -175,7 +175,7 @@ These are mutually exclusive. I must choose one to design the system.
 - ⚠️ Must implement reconciliation checks (daily balance audit)
 - ⚠️ Must handle concurrency correctly (database-level locking)
 
-**⚠️ CRITICAL:** This decision assumes the BRD's blockchain reference is superseded. **Must confirm with Lincoln before Phase 2.**
+**✅ CONFIRMED:** Lincoln has confirmed the 1:1 fiat-backed internal ledger. The BRD's blockchain/Ethereum reference is superseded (Document Precedence Rule: a direct answer from Lincoln supersedes any document).
 
 **Related Decisions:** DD-004 (FCA Compliance Path), DD-009 (Transaction Types)
 
@@ -495,13 +495,13 @@ CREATE TABLE wallets (
 
 | Status | Count | Decisions |
 |--------|-------|-----------|
-| ✅ **APPROVED** | 5 | DD-001, DD-005, DD-006, DD-009, DD-010 |
+| ✅ **APPROVED** | 6 | DD-001, DD-003, DD-005, DD-006, DD-009, DD-010 |
 | 🟡 **PROPOSED** | 4 | DD-002, DD-007, DD-008, DD-011 |
-| ⚠️ **WORKING ASSUMPTION** | 2 | DD-003, DD-004 |
+| ⚠️ **WORKING ASSUMPTION** | 1 | DD-004 |
 
-**BLOCKING:** DD-003 and DD-004 require Lincoln + legal advisor confirmation before Phase 2.
+**BLOCKING:** DD-004 (FCA compliance path) requires Lincoln + legal advisor confirmation before Phase 2. DD-003 is confirmed (C01 resolved).
 
 ---
 
 *Document prepared by Rohit Bamane — KO Phase 1 Discovery*
-*Living document — updated as decisions are made*
+*Version 1.0 — Final*

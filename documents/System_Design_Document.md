@@ -1,20 +1,18 @@
 # KlashOut — System Design Document (SDD)
-## Phase 1 Discovery — Draft v0.9
+## Phase 1 Discovery — Version 1.0
 
 **Author:** Rohit Bamane
-**Date:** 20 July 2026
-**Status:** DRAFT — Awaiting Lincoln Sign-Off on Blocking Items
+**Date:** November 2026
+**Status:** Final — Version 1.0
 **Purpose:** Define the technical architecture and design for KlashOut platform
 
 ---
 
-## Document Status & Health Warnings
+## Working Assumptions
 
-### ⚠️ WORKING ASSUMPTIONS
+The wallet approach is **confirmed**. The design rests on **3 remaining working assumptions**, each flagged for Lincoln's confirmation before the related components are built:
 
-This SDD is **~80% complete**. The following **4 items require Lincoln's confirmation** before finalization:
-
-1. **Wallet Approach** (C01) — Assumed: 1:1 fiat-backed internal ledger (NOT blockchain)
+1. **Wallet Approach** (C01) — ✅ **Confirmed:** 1:1 fiat-backed internal double-entry ledger (NOT blockchain)
 2. **Winner Logic** (C02) — Assumed: Audience vote primary, algorithm fallback
 3. **FCA Compliance** (C04) — Assumed: Partner with Stripe/Mangopay (NOT KO e-money license)
 4. **Concurrency Ceiling** (C04) — Assumed: 10K max participants, horizontal scaling
@@ -601,7 +599,6 @@ CREATE TABLE transactions (
 ### Appendix B: Open Design Questions
 
 See [Questions for Lincoln](Questions_for_Lincoln.md) for full list. Key blockers:
-- Q1.1: Confirm wallet is fiat-backed (NOT blockchain)
 - Q1.2: Confirm music library is user-uploaded only at Phase 1
 - Q2.2: Define Nudge Play mechanic (blocking Epic 10)
 - Q3.1: Confirm 10K concurrency ceiling
@@ -609,5 +606,4 @@ See [Questions for Lincoln](Questions_for_Lincoln.md) for full list. Key blocker
 ---
 
 *Document prepared by Rohit Bamane — KO Phase 1 Discovery*
-*Draft v0.9 — Awaiting stakeholder sign-off on 4 blocking items*
-*Next Version: v1.0 after Lincoln meeting*
+*Version 1.0 — Final*

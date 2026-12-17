@@ -20,13 +20,14 @@
             <!-- Document Status -->
             <section class="card">
                 <div class="card-header">
-                    <h2 class="card-title mb-0">⚠️ Document Status</h2>
+                    <h2 class="card-title mb-0">Document Status</h2>
                 </div>
                 <div class="card-body">
-                    <p class="alert alert-warning">This first draft of SDD is <strong>~80% complete</strong>. A more thorough version will be produced after the SRS is signed off. The following <strong>4 items require Lincoln's confirmation</strong> before finalization:</p>
+                    <p><strong>Status:</strong> Final — Version 1.0</p>
+                    <p class="alert alert-warning">The wallet approach is <strong>confirmed</strong>. The design rests on <strong>3 remaining working assumptions</strong>, each flagged for Lincoln's confirmation before the related components are built:</p>
 
                     <ol>
-                        <li><strong>Wallet Approach</strong> (C01) — Assumed: 1:1 fiat-backed internal ledger (NOT blockchain)</li>
+                        <li><strong>Wallet Approach</strong> (C01) — ✅ <strong>Confirmed:</strong> 1:1 fiat-backed internal double-entry ledger (NOT blockchain)</li>
                         <li><strong>Winner Logic</strong> (C02) — Assumed: Audience vote primary, algorithm fallback</li>
                         <li><strong>FCA Compliance</strong> — Assumed: Partner with Stripe/Mangopay (NOT KO e-money license)</li>
                         <li><strong>Concurrency Ceiling</strong> (C04) — Assumed: 10K max participants, horizontal scaling</li>

@@ -3,7 +3,7 @@
 
 **Author:** Rohit Bamane
 **Date:** 20 July 2026
-**Purpose:** Resolve all open items and contradictions to enable Phase 1 sign-off
+**Purpose:** Resolve all open items and contradictions ahead of the Phase 2 build
 **Meeting Format:** Structured Q&A with decision logging
 **Expected Duration:** 90-120 minutes
 
@@ -11,7 +11,7 @@
 
 ## Pre-Meeting Notes
 
-Lincoln, this document contains **all outstanding questions** I need answered to finalize Phase 1 deliverables (Requirements Document and System Design Document).
+Lincoln, this document contains **all outstanding questions** raised by the Phase 1 deliverables (Requirements Document and System Design Document).
 
 I've grouped questions by priority:
 - 🔴 **BLOCKING** — Must be resolved before Phase 2 design can proceed
@@ -28,7 +28,9 @@ These questions have **legal and financial stakes**. I strongly recommend having
 
 ---
 
-### Q1.1 — Klash Coin Wallet: Fiat vs Blockchain (BLOCKING 🔴)
+### Q1.1 — Klash Coin Wallet: Fiat vs Blockchain ✅ RESOLVED
+
+**Decision:** Confirmed by Lincoln: **1:1 fiat-backed internal double-entry ledger** (NOT blockchain). Questions 1 and 4 below are closed; questions 2 and 3 (legal advice and FCA compliance path, DD-004) remain open.
 
 **Background:** I've found a direct contradiction in the source documents regarding the wallet technology:
 
@@ -501,7 +503,7 @@ After this meeting, I will:
 
 1. **Log all decisions** in the Design Decisions Log
 2. **Update the Requirements Document** with confirmed values
-3. **Finalize the System Design Document** using your decisions
+3. **Update the System Design Document** with your decisions
 4. **Close all open items** in the SRS
 5. **Submit Phase 1 deliverables** for your 7-day acceptance review
 
